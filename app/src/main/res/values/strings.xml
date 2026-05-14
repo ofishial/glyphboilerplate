@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Glyphotchi</string>
+    <string name="toy_name">Glyphotchi</string>
+    <string name="toy_summary">A custom Glyph Toy for the Nothing Phone 3</string>
+</resources>
